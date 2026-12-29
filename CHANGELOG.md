@@ -1,5 +1,19 @@
 # Changelog — AI-Native PDLC Maturity Model
 
+## v1.5.1 — 2026-12-29
+
+**Three tests put right, and one step with them.** Each test asked for something that its own level doesn't describe, or that a higher level does. D9's step from A to B, and its test, now say that Product Marketing may own the messaging brief. The words were approved by David Facer on 12/29/2026 ("Yes, I approve everything on this page"), and drafted by DT2 after a fresh reading of all 36 tests against their levels, by a reader who had not seen earlier ones.
+
+| Dimension | A score taken against v1.5.0 may move |
+|---|---|
+| D5 | An A may read B where the method, its tie to strategy and who decides are plain to see, and the backlog's whole order couldn't be reconstructed. A B may read A where its tie to strategy or who decides can't be seen without asking, or where a contested decision of the current cycle, or the last one where the cycle had none, has no rationale on record. |
+| D7 | A C may read D where every audience's rendering is kept current and a person still checks or sends it. A D may read C where changes go out automatically, but on a schedule that leaves renderings behind the direction. |
+| D9 | An A may read B where Product Marketing owns a messaging brief drawn from Product Management's positioning and pricing, or where market-facing functions work from the artifacts that bear on their work, shape the message for their audience and write their own renderings. A B may read A where a function can't show that it worked from those that bear on its work, or has changed a core idea without Product Management's agreement. The core ideas are who the product is for, the problem it solves, the advantage it claims, and the basis of its price. |
+
+A change at one level can move a score at any level above it. No level, sustainment, definition or note changed, and no other transition.
+
+Changed: the three tests, D9's step from A to B and the version line in `ai_native_pdlc_maturity_model.md`; the same step as D9's essay tells it, in `deep_dives/d9.md`; and the version and commit that `short_form.yml` cites. Work Item OKF-TOGAF#306.
+
 ## v1.5.0 — 2026-12-29
 
 **The model brought up to how AI-native product work is done now.** The words were approved by David Facer on 12/28/2026 ("Yes, I approve the PDLC words. I've reviewed them.", and for what two trials then changed, "Yes, I approve the SDLC page and both PDLC choices" and "Yes, I approve the changed PDLC words"). DTOG and DT2 drafted them, and DT2 made the last changes.

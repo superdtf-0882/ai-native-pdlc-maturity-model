@@ -1,6 +1,6 @@
 # AI-Native PDLC Maturity Model — Matrix
 
-**Version 1.5.0 — 2026-12-29** (the model brought up to how AI-native product work is done now: what a builder may decide is written into the specification, an agent's authority is written down beside the PM's, ratification is released as the record earns it, an experiment says what its result would change and what it costs, and waiting is counted apart from working. D4–D6 and D9–D12 change at their levels, and D8 in its tests; D7 stands. "How to read this model" says when a level is reached. **A score in any dimension may move;** `CHANGELOG.md` says how. D1–D3 cite the shared intelligence layer at STD-SHARED-INTELLIGENCE v1.5, in SDLC `v1.6.1`.) Previously: **Version 1.4.0 — 2026-11-18** (D1–D3 cite the shared intelligence layer at STD-SHARED-INTELLIGENCE v1.3, in SDLC `v1.5.0`, where they cited v1.2 at SDLC `v1.4.3`. No text of this model's own changed; what D1–D3 measure changes with the layer. Earlier: v1.3.0, 2026-11-14, two clauses for a product that contains AI, in D4 and D11.)
+**Version 1.5.1 — 2026-12-29** (three tests ask for the level they guard and no more: D5 and D9 at Level B, and D7 at Level D. D9's step into Level B says that Product Marketing may own the messaging brief. No level's description changed, and `CHANGELOG.md` says how a score can move.) Previously: **Version 1.5.0 — 2026-12-29** (the model brought up to how AI-native product work is done now: what a builder may decide is written into the specification, an agent's authority is written down beside the PM's, ratification is released as the record earns it, an experiment says what its result would change and what it costs, and waiting is counted apart from working. D4–D6 and D9–D12 change at their levels, and D8 in its tests; D7 stands. "How to read this model" says when a level is reached. **A score in any dimension may move;** `CHANGELOG.md` says how. D1–D3 cite the shared intelligence layer at STD-SHARED-INTELLIGENCE v1.5, in SDLC `v1.6.1`.) Previously: **Version 1.4.0 — 2026-11-18** (D1–D3 cite the shared intelligence layer at STD-SHARED-INTELLIGENCE v1.3, in SDLC `v1.5.0`, where they cited v1.2 at SDLC `v1.4.3`. No text of this model's own changed; what D1–D3 measure changes with the layer. Earlier: v1.3.0, 2026-11-14, two clauses for a product that contains AI, in D4 and D11.)
 
 This is the full A–E maturity matrix for the AI-Native PDLC Maturity Model — 12 dimensions (D1–D3 by reference, D4–D12 in full below), readable in-browser and directly usable as input to AI tools. **This markdown document is the source of truth for D4–D12.** D1–D3 are sourced from `shared_intelligence_layer.md`, not this file; D4 is this model's own (see D4's own note below).
 
@@ -117,7 +117,7 @@ Prioritization is an informal, recurring negotiation — no consistent framework
 
 Name a consistent prioritization method and require documented tradeoff rationale for every contested priority decision.
 
-**Verification:** Any stakeholder can reconstruct why the backlog is ordered the way it is without asking the PM.
+**Verification:** A stakeholder can see, without asking the PM, the method the backlog is ordered by, how it ties to strategy and who decides, and can read the rationale for each contested decision of the current cycle, or for the last one where the cycle had none.
 
 ### B — Modeled
 
@@ -241,7 +241,7 @@ Product direction is communicated in audience-differentiated form — Engineerin
 
 Move from event-driven to continuous propagation. Product direction artifacts should update as PM artifacts update.
 
-**Verification:** A material roadmap change propagates to all audiences within a defined timeframe without a manual communication step.
+**Verification:** The last material roadmap change was in every audience's rendering without waiting for the next scheduled communication or event. A person may still check it or send it.
 
 ### D — Integral
 
@@ -323,9 +323,9 @@ GTM execution is episodic and launch-driven — positioning, pricing, and messag
 
 **Transition from A to B**
 
-Establish a GTM cadence tied to release milestones. Define the minimum PM-owned artifacts that drive GTM activation (positioning statement, pricing rationale, messaging brief) and require them for every release.
+Establish a GTM cadence tied to release milestones. Define the minimum artifacts that drive GTM activation, and require them for every release: a positioning statement and a pricing rationale, both PM-owned, and a messaging brief drawn from them, which Product Marketing may own.
 
-**Verification:** The positioning statement, pricing rationale, and messaging brief driving the current release all originate from the same PM-owned source, not independently produced by each market-facing function.
+**Verification:** The positioning statement and pricing rationale behind the current release are owned by Product Management. The messaging brief is drawn from them, and Product Marketing may own it. Each market-facing function can show that it worked from those of the three that bear on its work. A function may shape the message for its audience and write its own renderings, while the core ideas stay Product Management's.
 
 ### B — Modeled
 
