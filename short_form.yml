@@ -22,9 +22,10 @@
 # RE-VERIFIED 2026-11-14 against 58dadb1 (the text commit of v1.3.0): D4.C and D11.C gain a clause for a product that contains AI, which their cells, seven to nine words each, do not compress; the matrix carries it. No other cell's text changed; the cells unchanged.
 # RE-VERIFIED 2026-11-18 against 3b95b7b (the text commit of v1.4.0): D4-D12 unchanged; only the D1-D3 basis line moved, and D1-D3's cells come from SDLC's own short form, so this file's cells are unchanged.
 # RE-VERIFIED 2026-12-29 against 4c93e6a (the text commit of v1.5.0): each of the 45 cells read against its level. 17 are re-worded: 13 did not say what their level says, and four follow a change to it (D4.C, D6.C, D10.B, D12.C). The other 28 stand.
+# RE-VERIFIED 2026-12-29 against aac6f8e (the text commit of v1.5.1): three tests and one step changed and no level did, so the 45 cells stand.
 version: "1.0.0"
-source_matrix_version: "1.5.0"
-source_matrix_commit: "4c93e6af7cb8e6c8b19393f831f41a00237ed760"
+source_matrix_version: "1.5.1"
+source_matrix_commit: "aac6f8e3cf436182b329e5e7ed946bdd8bdc8655"
 generated: "2026-07-28"
 
 dimensions:
