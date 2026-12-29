@@ -1,6 +1,6 @@
 # AI-Native PDLC Maturity Model — Matrix
 
-**Version 1.4.0 — 2026-11-18** (D1–D3 cite the shared intelligence layer at STD-SHARED-INTELLIGENCE v1.3, in SDLC `v1.5.0`, where they cited v1.2 at SDLC `v1.4.3`. No text of this model's own changed; what D1–D3 measure changes with the layer. Earlier: v1.3.0, 2026-11-14, two clauses for a product that contains AI, in D4 and D11.)
+**Version 1.5.0 — 2026-12-29** (the model brought up to how AI-native product work is done now: what a builder may decide is written into the specification, an agent's authority is written down beside the PM's, ratification is released as the record earns it, an experiment says what its result would change and what it costs, and waiting is counted apart from working. D4–D6 and D9–D12 change at their levels, and D8 in its tests; D7 stands. "How to read this model" says when a level is reached. **A score in any dimension may move;** `CHANGELOG.md` says how. D1–D3 cite the shared intelligence layer at STD-SHARED-INTELLIGENCE v1.5, in SDLC `v1.6.1`.) Previously: **Version 1.4.0 — 2026-11-18** (D1–D3 cite the shared intelligence layer at STD-SHARED-INTELLIGENCE v1.3, in SDLC `v1.5.0`, where they cited v1.2 at SDLC `v1.4.3`. No text of this model's own changed; what D1–D3 measure changes with the layer. Earlier: v1.3.0, 2026-11-14, two clauses for a product that contains AI, in D4 and D11.)
 
 This is the full A–E maturity matrix for the AI-Native PDLC Maturity Model — 12 dimensions (D1–D3 by reference, D4–D12 in full below), readable in-browser and directly usable as input to AI tools. **This markdown document is the source of truth for D4–D12.** D1–D3 are sourced from `shared_intelligence_layer.md`, not this file; D4 is this model's own (see D4's own note below).
 
@@ -24,6 +24,12 @@ Dimensions are independently scored — an organization can be advanced in one d
 
 Each level is followed by the transition required to reach the next level, and a verification clause — a practical test of whether the destination state was actually reached, not just claimed. Level E is followed by a sustainment note instead of a further transition, since there is no Level F: at the top of the ladder, the work shifts from climbing to keeping the capability from quietly regressing.
 
+Wherever this model names a function or a team, it means the people and the agents who work in it. Where one person and several agents hold the functions between them, a level's test is read across those roles. Where a level says that the PM ratifies or decides, a person does it, or an agent does it for a class of decision delegated to it by name and with limits (D6), and never on a recommendation that agent made itself.
+
+Every control this model describes is read by the family's guardrail rule, and every claim it asks an agent to make by the family's no-guessing rule. Each is stated once, in the SDLC model's repository, as `guardrail_rule.md` and `no_guessing_rule.md`: https://github.com/superdtf-0882/ai-native-sdlc-maturity-model/tree/v1.6.1
+
+A level is reached when its description and the test of the step into it both hold. Level A has no step into it, and is reached on its description. A practice that has gone past what a level describes meets that description. Where a level calls something manual, or done by hand, that says what the level allows: a practice that has automated it still meets the description. Where a level keeps a decision for a person, it still needs the person.
+
 **Pre-AI and Exempt:** STD-EA-MM's text at v1.1.2, github.com/superdtf-0882/ai-native-ea-maturity-model.
 
 **Family position:** PDLC measures the Product Management function. D1–D3 are inherited by reference from `STD-SHARED-INTELLIGENCE`; D4–D12 are this model's own, D4 diverging from `STD-SDLC-MM` D4 and D12 echoing `STD-SDLC-MM` D13.
@@ -31,7 +37,7 @@ Each level is followed by the transition required to reach the next level, and a
 
 ## D1–D3. Shared Intelligence Layer
 
-**Basis:** STD-SHARED-INTELLIGENCE v1.3, github.com/superdtf-0882/ai-native-sdlc-maturity-model/shared_intelligence_layer.md at v1.5.0; referenced.
+**Basis:** STD-SHARED-INTELLIGENCE v1.5, github.com/superdtf-0882/ai-native-sdlc-maturity-model/shared_intelligence_layer.md at v1.6.1; referenced.
 
 D1 (Market discovery & definition), D2 (Buyer/user persona development), and D3 (Positioning & competitive intelligence) are inherited by reference from `shared_intelligence_layer.md` — the canonical source, ratified 2026-07-23. This matrix does not maintain its own copy of D1–D3; see that document for the full A–E ladder text for all three.
 
@@ -45,7 +51,7 @@ PDLC-specific deltas on top of the shared text:
 
 ## D4. Requirements management
 
-**Type:** Shared origin, diverged content | **Note:** PDLC delta: traceability extends upstream to market/user signal (D1–D3) and downstream to portfolio investment (D8). The PM function owns this bridge. D4 diverges from `STD-SDLC-MM` D4 in kind, not degree: PDLC's D4 gates portfolio investment and upstream/downstream traceability. Per that reasoning, D4 carries its own full ladder here rather than a shared-source reference. Where a product the function manages contains AI, Level C's sentence on wrong outputs holds at D and E as well.
+**Type:** Shared origin, diverged content | **Note:** PDLC delta: traceability extends upstream to market/user signal (D1–D3) and downstream to portfolio investment (D8). The PM function owns this bridge. D4 diverges from `STD-SDLC-MM` D4 in kind, not degree: PDLC's D4 gates portfolio investment and upstream/downstream traceability. Per that reasoning, D4 carries its own full ladder here rather than a shared-source reference. Where a product the function manages contains AI, Level C's sentence on wrong outputs holds at D and E as well. So does its sentence on the builder's decisions.
 
 **Definition:** The capability to author precise, testable, machine-actionable specifications with full traceability from market/user signal through delivery, such that specification quality directly gates AI generation quality, verification coverage, and portfolio investment decisions.
 
@@ -65,13 +71,13 @@ A consistent specification format is adopted and AI assists with drafting. The s
 
 **Transition from B to C**
 
-Make specifications machine-actionable. Define what machine-actionable means for your engineering context such that an AI generation tool can consume a specification without human reformulation. Begin building systematic traceability from market/user signal to specification. Where a product the function manages contains AI, add to the specification of each feature whose output comes from AI what a wrong output looks like and how a user can check the output before acting on it.
+Make specifications machine-actionable. Define what machine-actionable means for your engineering context such that an AI generation tool can consume a specification without human reformulation. State which decisions the specification leaves to the builder, person or agent, and what the builder does on meeting one it was not given: stop and ask, or proceed and record the choice. A specification a tool can consume, and must still guess from, is not yet machine-actionable. Begin building systematic traceability from market/user signal to specification. Where a product the function manages contains AI, add to the specification of each feature whose output comes from AI what a wrong output looks like and how a user can check the output before acting on it.
 
-**Verification:** An AI generation tool consumes a specification as written and produces a usable draft artifact without a person first restructuring or reformulating it. Where a product the function manages contains AI, a reviewer can find both in the specification of any feature whose output comes from AI, without asking its author.
+**Verification:** An AI generation tool consumes a specification as written and produces a usable draft artifact without a person first restructuring or reformulating it, and where the builder decided something the specification left open, or stopped to ask, the draft artifact's record shows which. Where a product the function manages contains AI, a reviewer can find both in the specification of any feature whose output comes from AI, without asking its author.
 
 ### C — Continuous
 
-Specifications are structured and machine-actionable. AI generation tools can consume them without human reformulation. Traceability from market/user signal to specification is maintained systematically. Where a product the function manages contains AI, the specification of each feature whose output comes from AI states what a wrong output looks like and how a user can check the output before acting on it.
+Specifications are structured and machine-actionable. AI generation tools can consume them without human reformulation. Each specification states, or points to where it is stated, which decisions are the builder's to make and what the builder does where it is silent. Traceability from market/user signal to specification is maintained systematically. Where a product the function manages contains AI, the specification of each feature whose output comes from AI states what a wrong output looks like and how a user can check the output before acting on it.
 
 **Transition from C to D**
 
@@ -119,13 +125,13 @@ Prioritization is a formalized, recurring activity with the elements of a framew
 
 **Transition from B to C**
 
-Adopt a consistent prioritization framework with defined decision roles. Require documented tradeoff rationale for every contested priority decision — even when financial expedience is the outcome.
+Put prioritization on a cadence more frequent than release, or on a set cadence of its own where releases are on demand or at least weekly. Extend the framework so that it weighs current commitments, technical debt, and aspirational market goals together, and state who decides.
 
-**Verification:** A contested decision from the current cycle has documented tradeoff rationale on file, even where financial expedience was the deciding factor.
+**Verification:** Over the last three releases there were more prioritization events than releases, or, where releases are on demand or at least weekly, the last three events took place on the set cadence; and a decision from the current cycle shows how commitments, technical debt and market goals were weighed, and who decided.
 
 ### C — Continuous
 
-Prioritization is a formalized event occurring on a cadence more frequent than release. A strategic prioritization framework accounts for current commitments, technical debt, and aspirational market goals. Decision authority is defined, but not yet tightly linked to budget authority.
+Prioritization is a formalized event occurring on a cadence more frequent than release, or on a set cadence of its own where releases are on demand or at least weekly. A strategic prioritization framework accounts for current commitments, technical debt, and aspirational market goals. Decision authority is defined, but not yet tightly linked to budget authority.
 
 **Transition from C to D**
 
@@ -151,7 +157,7 @@ Prioritization decisions are AI-assisted, continuously maintained, and fully tra
 
 ## D6. Executive engagement & authority
 
-**Type:** Model-native | **Note:** The progression describes consolidation of structural authority. Authority is maintained structurally, not won through ongoing conflict.
+**Type:** Model-native | **Note:** The progression describes consolidation of structural authority. Authority is maintained structurally, not won through ongoing conflict. Level C's sentence on decisions delegated to agents holds at D and E as well.
 
 **Definition:** The capability to maintain structural authority over portfolio, roadmap, pricing, and release scope decisions through a governed executive interface cadence — where authority is maintained, not negotiated.
 
@@ -171,23 +177,23 @@ Authority over portfolio, roadmap, pricing, and release scope is guided by Produ
 
 **Transition from B to C**
 
-Formalize the scope of PM authority explicitly — document which decisions PM makes independently, which require ratification, and which require approval.
+Formalize the scope of PM authority explicitly — document which decisions PM makes independently, which require ratification, and which require approval. Where the function delegates a decision to an agent, name the decision and its limits in the same document; the authority remains the function's.
 
-**Verification:** A contested decision can be resolved by referencing the authority document, not by convening a stakeholder meeting.
+**Verification:** A contested decision can be resolved by referencing the authority document, not by convening a stakeholder meeting, and an agent's authority for a decision it took can be found in the same document.
 
 ### C — Continuous
 
-Authority over portfolio, roadmap, pricing, and release scope is held by Product Management and ratified by senior leadership. PM defines the terms of decisions; leadership approves rather than initiates. The scope of unilateral PM authority is explicit and documented, even where it remains narrow.
+Authority over portfolio, roadmap, pricing, and release scope is held by Product Management and ratified by senior leadership. PM defines the terms of decisions; leadership approves rather than initiates. The scope of unilateral PM authority is explicit and documented, even where it remains narrow. Decisions delegated to agents are named there with their limits.
 
 **Transition from C to D**
 
-Remove ratification requirements from day-to-day portfolio, roadmap, and pricing decisions. Reserve senior leadership engagement for portfolio-level strategic conflicts and fiduciary exceptions.
+Remove ratification from day-to-day portfolio, roadmap, and pricing decisions, class by class, as the record shows that ratification no longer changes the outcome. Keep it for fiduciary exceptions, for what cannot be undone, and for any class where it still does. Reserve senior leadership engagement for portfolio-level strategic conflicts and those exceptions.
 
-**Verification:** PM can make and execute a significant roadmap or pricing decision without waiting for an approval cycle.
+**Verification:** PM can make and execute a significant roadmap or pricing decision without waiting for an approval cycle, and each class of decision released from ratification can be shown from the record to have earned it.
 
 ### D — Integral
 
-Product Management holds portfolio, roadmap, pricing, and release scope authority on its own terms. Decisions are transparent, documented, and supportable without requiring executive defense. The executive interface cadence governs strategic alignment and exception handling — it is the arena for surfacing conflicts PM cannot resolve unilaterally, not the mechanism by which authority is granted or withheld.
+Product Management holds portfolio, roadmap, pricing, and release scope authority on its own terms. Decisions are transparent, documented, and supportable without requiring executive defense. The executive interface cadence governs strategic alignment and exception handling — it is the arena for surfacing conflicts PM cannot resolve unilaterally, not the mechanism by which authority is granted or withheld. Ratification remains only for fiduciary exceptions, for what cannot be undone, and for any class where the record shows it still changes the outcome, and keeping it there does not count against this level. That holds at E as well.
 
 **Transition from D to E**
 
@@ -277,7 +283,7 @@ Portfolio decisions are made at defined planning cycles using a consistent inves
 
 Connect the portfolio framework to D1-D3 market intelligence and D4 requirements state as explicit inputs. AI should support scenario modeling across portfolio options. Begin tracking whether prior portfolio bets are producing expected returns.
 
-**Verification:** When an outcome signal materially changes the expected return of a portfolio bet, the portfolio framework surfaces that change without a manual review being triggered.
+**Verification:** A portfolio decision from the current cycle can be shown to have used current D1-D3 intelligence and D4 requirements state, a scenario was modeled across the options, and the expected returns of earlier bets are being tracked against what has happened since.
 
 ### C — Continuous
 
@@ -287,7 +293,7 @@ Portfolio decisions are made using a framework that explicitly incorporates curr
 
 Close the feedback loop from D11 (outcome measurement) into portfolio investment modeling.
 
-**Verification:** An AI-surfaced investment recommendation exists that required only ratification or override, not manual assembly of the underlying case.
+**Verification:** When an outcome signal materially changes the expected return of a portfolio bet, the model shows the change without a manual review being triggered.
 
 ### D — Integral
 
@@ -297,7 +303,7 @@ Portfolio investment decisions are continuously modeled against D1-D3 market int
 
 Move start/stop/scale triggers from calendar-driven to signal-driven. AI-surfaced investment recommendations should be decision-ready — the PM function's work shifts from assembling the investment case to ratifying or overriding with documented reasoning.
 
-**Verification:** A start/stop/scale decision can be shown to have been triggered by a signal, not by the arrival of a calendar date.
+**Verification:** A start/stop/scale decision can be shown to have been triggered by a signal, not by a calendar date, and an AI-surfaced recommendation required only ratification or override, not manual assembly of the case.
 
 ### E — Telemetric
 
@@ -329,7 +335,7 @@ GTM execution runs on a defined cadence tied to release milestones. Positioning,
 
 Build a shared PM-owned model that drives positioning, pricing, and messaging across all market-facing functions from the same source.
 
-**Verification:** A competitive move triggers a GTM model update without requiring a new release.
+**Verification:** The battlecards, messaging briefs and pricing rationale for the current release are all rendered from the one shared model, and no market-facing function maintains a version of its own.
 
 ### C — Continuous
 
@@ -339,11 +345,11 @@ A shared PM-owned model drives positioning, pricing, and messaging across market
 
 Move from milestone-triggered to signal-responsive GTM. The shared model should begin updating in response to D1-D3 intelligence signals rather than only at release boundaries.
 
-**Verification:** Pricing has been reviewed and updated in response to a market signal since the last release, not only at the release boundary itself.
+**Verification:** The last material competitive move led to a GTM model update, or to a recorded decision against one, without waiting for a new release; and the last market signal that bore on pricing led to a pricing review, with the price changed or held and the reason recorded, without waiting for one either.
 
 ### D — Integral
 
-GTM activation becomes push/pull rather than milestone-triggered. Pricing intelligence is continuously available and informs GTM positioning on a formalized but ongoing basis — pricing is no longer set once per release but reviewed and updated in response to market signals on a defined cadence. Market-facing functions can pull current positioning, pricing, and messaging from the shared model on demand, or receive pushed updates when material signals trigger a GTM review.
+GTM activation becomes push/pull rather than milestone-triggered. Pricing intelligence is continuously available and informs GTM positioning on a formalized but ongoing basis — pricing is no longer set once per release but reviewed and, where the review calls for it, updated in response to market signals on a defined cadence. Market-facing functions can pull current positioning, pricing, and messaging from the shared model on demand, or receive pushed updates when material signals trigger a GTM review.
 
 **Transition from D to E**
 
@@ -359,7 +365,7 @@ Positioning, pricing, messaging, and provisioning are continuously maintained by
 
 ## D10. Experimentation & validation
 
-**Type:** Model-native | **Note:** Subsumption principle — at Level E, this activity is subsumed into the main delivery and feedback cycle. Level E is not better prototyping — it is the disappearance of the prototype track as a distinct practice.
+**Type:** Model-native | **Note:** Subsumption principle — at Level E, this activity is subsumed into the main delivery and feedback cycle. Level E is not better prototyping — it is the disappearance of the prototype track as a distinct practice. Level B's sentence on what an experiment would change and cost holds at C and D as well.
 
 **Definition:** The capability to define hypotheses, design MVPs/increments, validate against market signals, and close the learning loop back to requirements and portfolio decisions.
 
@@ -369,13 +375,13 @@ Prototyping and market validation are ad hoc — initiated informally when someo
 
 **Transition from A to B**
 
-Establish a hypothesis documentation standard for all prototyping and market validation work. Every experiment should state its hypothesis, success criteria, and intended destination (which D4 requirement or D8 portfolio decision it is intended to inform) before it begins.
+Establish a hypothesis documentation standard for all prototyping and market validation work. Every experiment should state its hypothesis, success criteria, and intended destination (which D4 requirement or D8 portfolio decision it is intended to inform) before it begins. Before an experiment begins, state also the question the decision needs answered and the question the experiment can answer; what its result would change: the decision, the amount committed up front, or the risk the project is judged at; what it costs, in money and in delay to launch, beside the cost of building the smallest increment that answers the same question and watching it; and who runs it. Where building and watching is cheaper, build and watch. An experiment whose result would change nothing is not run.
 
-**Verification:** A prototyping or validation effort in flight has a stated hypothesis, success criteria, and intended destination on record before it concludes, not reconstructed after the fact.
+**Verification:** A prototyping or validation effort in flight has a stated hypothesis, success criteria, and intended destination on record before it concludes, not reconstructed after the fact, and its record states what its result would change and what it costs beside building and watching.
 
 ### B — Modeled
 
-Prototyping and market validation run on a defined process with explicit hypothesis documentation. AI assists in synthesizing validation findings and comparing outcomes against hypotheses. The parallel track remains clearly separate from production delivery — findings must be manually reformulated into D4 requirements before engineering can act on them.
+Prototyping and market validation run on a defined process with explicit hypothesis documentation. AI assists in synthesizing validation findings and comparing outcomes against hypotheses. The parallel track remains clearly separate from production delivery — findings must be manually reformulated into D4 requirements before engineering can act on them. Each experiment is bought like any other investment: its record states what its result would change and what it costs beside building and watching.
 
 **Transition from B to C**
 
@@ -411,7 +417,7 @@ The experimentation and validation activity has been subsumed into the main deli
 
 ## D11. Analytics & outcome measurement
 
-**Type:** Model-native | **Note:** This is the PM-function view of instrumentation — product outcome measurement, not delivery-system observability (`STD-SDLC-MM` D12). Failure classification vocabulary at Level D is borrowed from `STD-PRIORITIZATION-MM`. Where a product the function manages contains AI, Level C's sentence on wrong outputs and users' checks holds at D and E as well. A wrong output from AI in a product is a product outcome measured from Level C; it is not the "model error" of the four failure classes at D and E, which is the prioritization model's error. The rate of wrong outputs may come from engineering's evaluation of the product's AI, which `STD-SDLC-MM` D12 asks for at its Level D; the two models are scored apart.
+**Type:** Model-native | **Note:** This is the PM-function view of instrumentation — product outcome measurement, not delivery-system observability (`STD-SDLC-MM` D12). Failure classification vocabulary at Level D is borrowed from `STD-PRIORITIZATION-MM`. Where a product the function manages contains AI, Level C's sentence on wrong outputs and users' checks holds at D and E as well. A wrong output from AI in a product is a product outcome measured from Level C; it is not the "model error" of the four failure classes at D and E, which is the prioritization model's error. The rate of wrong outputs may come from engineering's evaluation of the product's AI, which `STD-SDLC-MM` D12 asks for at its Level D; the two models are scored apart. Level B's words on a measure the function can read hold at C, D and E as well.
 
 **Definition:** The capability to continuously measure whether PM decisions are producing intended results — revenue impact, adoption, retention, customer satisfaction — and feed those signals back into upstream dimensions as a closed loop.
 
@@ -421,13 +427,13 @@ Outcome measurement is retrospective and anecdotal — success is assessed infor
 
 **Transition from A to B**
 
-For every material prioritization decision, record the expected outcome, measure, owner, and review date before commitment.
+For every major initiative, record the expected outcome, measure, owner, and review date before commitment. Name a measure the function can read today, or make building the means to read it part of the commitment.
 
-**Verification:** The PM function can state what success looks like for every item in the active portfolio — before delivery, not after.
+**Verification:** The PM function can state what success looks like for each major initiative in flight, before delivery and not after, and can read the named measure or show the work that will let it by the time of the review.
 
 ### B — Modeled
 
-Major initiatives receive scheduled outcome reviews. AI assists in assembling outcome data and comparing realized results against original hypotheses. Outcome measurement is initiative-scoped — there is no standing view of portfolio-level outcome performance, and findings do not automatically feed back into D1 or D5.
+Major initiatives receive scheduled outcome reviews, each against a measure the function can read by the time of the review. AI assists in assembling outcome data and comparing realized results against original hypotheses. Outcome measurement is initiative-scoped — there is no standing view of portfolio-level outcome performance, and findings do not automatically feed back into D1 or D5.
 
 **Transition from B to C**
 
@@ -465,7 +471,7 @@ Outcome measurement is a continuously operating, AI-assisted feedback layer — 
 
 ## D12. Feedback loop velocity
 
-**Type:** Model-native (compare `STD-SDLC-MM` D13) | **Note:** PDLC's measurement frame is the full PDLC chain (D1–D11) rather than the engineering delivery chain. Slow feedback is an existential threat; fast feedback is a going-concern advantage.
+**Type:** Model-native (compare `STD-SDLC-MM` D13) | **Note:** PDLC's measurement frame is the full PDLC chain (D1–D11) rather than the engineering delivery chain. Slow feedback is an existential threat; fast feedback is a going-concern advantage. Level C's sentence on waiting holds at D and E as well.
 
 **Definition:** The end-to-end cycle time from signal — market, user, outcome, competitive — to shipped and validated response, as a property of the whole PM system rather than any individual stage.
 
@@ -485,13 +491,13 @@ Cycle time is measured retrospectively for major releases or strategic pivots, b
 
 **Transition from B to C**
 
-Move from retrospective measurement to continuous tracking. Cycle time should be a standing metric, broken down by stage and handoff across the D1-D11 chain, so the organization can identify which handoff currently dominates total cycle time.
+Move from retrospective measurement to continuous tracking. Cycle time should be a standing metric, broken down by stage and handoff across the D1-D11 chain, so the organization can identify which handoff currently dominates total cycle time. Separate the time work is being done from the time it waits, and count the waits by kind: on a ratification or decision, on an answer, on a review, on a scheduled cycle. Where generation takes minutes, the cycle is mostly waiting, and a view by stage alone will look for the constraint in the wrong place.
 
-**Verification:** Cycle time is reported as a standing metric broken down by stage and handoff, not recomputed specially when someone asks.
+**Verification:** Cycle time is reported as a standing metric broken down by stage and handoff, not recomputed specially when someone asks, and it states how much of the cycle was work and how much was waiting, with the waits counted by kind.
 
 ### C — Continuous
 
-Cycle time is tracked continuously as a standing metric, broken down by stage and handoff across the D1-D11 chain — the organization can identify which handoff currently dominates total cycle time, though addressing it requires separate prioritization and planning work.
+Cycle time is tracked continuously as a standing metric, broken down by stage and handoff across the D1-D11 chain — the organization can identify which handoff currently dominates total cycle time, though addressing it requires separate prioritization and planning work. Working time is separated from waiting time, and waits are counted by kind.
 
 **Transition from C to D**
 

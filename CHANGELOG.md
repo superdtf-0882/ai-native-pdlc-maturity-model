@@ -1,5 +1,43 @@
 # Changelog — AI-Native PDLC Maturity Model
 
+## v1.5.0 — 2026-12-29
+
+**The model brought up to how AI-native product work is done now.** The words were approved by David Facer on 12/28/2026 ("Yes, I approve the PDLC words. I've reviewed them.", and for what two trials then changed, "Yes, I approve the SDLC page and both PDLC choices" and "Yes, I approve the changed PDLC words"). DTOG and DT2 drafted them, and DT2 made the last changes.
+
+**D1–D3 now cite the shared intelligence layer at v1.5, in SDLC `v1.6.1`,** where they cited v1.3, at `v1.5.0`. This model writes no D1–D3 text of its own. The SDLC model's changelog says what changed in the layer, and how a D1–D3 score can move.
+
+**Every way a score can move in this model's own text:**
+
+| Dimension | A score taken against v1.4.0 may move |
+|---|---|
+| The note on people and agents | Either way, in any dimension that names a function. Up, where a test couldn't be applied to one person with several agents. Down, where a function's people have what the level asks and its agents don't. |
+| Any dimension | A level scored from its description or its test alone may move, if the other didn't hold. A level lost only because the practice had gone past what it describes may be regained. |
+| D4, D6, D10, D11 and D12 | A score above the level that first asks for it may fall below that level where the builder's decisions, the decisions delegated to agents, what an experiment would change and cost, a measure that can be read, or waiting counted apart is not kept up. |
+| D4, D5, D8 and D11 | An E may read D where an agent ratifies or decides on its own recommendations, or does so with no delegation by name and limits. A D may read E where it was held there only because an agent, and not a person, ratifies or decides, on another's recommendations and within such a delegation. |
+| D4 | A C may read B where a tool can consume a specification that does not say what the builder may decide or what it does at a gap. |
+| D5 | A C may read B where prioritization keeps no cadence more frequent than release, or set of its own where releases are on demand or at least weekly, or where a decision doesn't show how commitments, technical debt and market goals were weighed, or who decided. A B may read C where releases are on demand or at least weekly and prioritization keeps a set cadence of its own. |
+| D6 | A C may read B where agents take decisions the authority document does not name. A D may read C where ratification was dropped without the record to support it, or is still kept for some other class of decision that isn't a fiduciary exception, can be undone, and has no record of ratification changing the outcome. A C may read D where it was held there only because it kept ratification for what can't be undone, or for a class where the record shows it still changes the outcome. |
+| D7 | An E may read D where an agent's inconsistency with the direction goes unflagged. |
+| D8 | A practice held at B by a test meant for D may read C. One held at C by a test meant for E may read D. |
+| D8 | A C may read B where no scenario was modeled across the options, or earlier bets' returns aren't tracked. A D may read C where a recommendation needs only ratification and a change in a bet's return isn't shown without a review. An E may read D where decisions are triggered by signal and a recommendation still needs its case assembled by hand. |
+| D9 | A practice held at B by a test meant for D may read C. |
+| D9 | A C may read B where a function keeps its own version of the battlecards, briefs or pricing rationale. A D may read C where the last material competitive move, or the last market signal that bore on pricing, was not answered or waited for a release, or where a price was held with no reason recorded. A C may read D where it was held there only because a pricing review held the price, with the reason recorded, or because no market signal had come since the last release. |
+| D10 | A B may read A where an experiment's record does not state what its result would change and what it costs beside building and watching. |
+| D11 | A practice held at A for not covering every item may read B. A B whose measures can't be read by the time of the review may read A. |
+| D12 | A C may read B where the cycle is tracked by stage and waiting is not separated. |
+
+Where a level's rule builds on the level below it, a change at one level can move a score at any level above. A practice scored against this version reads each changed dimension from its lowest changed level up.
+
+The five levels, their names and the nine definitions stand.
+
+Changed:
+- `ai_native_pdlc_maturity_model.md`: three reading notes; D4, D5, D6, D10, D11 and D12 at their levels, steps and tests, with the notes on D4, D6, D10, D11 and D12; D9 at Level D and in two tests; three tests of D8; the version line and the D1–D3 basis line.
+- `deep_dives/`: ten of the twelve essays; D7's and D8's stand.
+- `short_form.yml`: 17 of its 45 cells.
+- `README.md`: its link to the layer.
+
+Work Item OKF-TOGAF#306.
+
 ## v1.4.0 — 2026-11-18
 
 **D1–D3 now cite the shared intelligence layer at v1.3, in SDLC `v1.5.0`.** This model writes no D1–D3 text of its own. Its basis line moves from STD-SHARED-INTELLIGENCE v1.2, at SDLC `v1.4.3`, to v1.3, at `v1.5.0`, ratified by David Facer on 2026-10-18 and released in SDLC `v1.5.0`. What D1–D3 measure changes with it: how current the intelligence is when a question arrives, not how often it is updated. SDLC's `v1.5.0` changelog says what changed in the layer.

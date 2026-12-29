@@ -32,27 +32,27 @@ dimensions:
     levels:
       A: "Informal specs, unsystematic AI drafting, no shared traceability yet."
       B: "Shared spec record exists; AI drafts, humans still reformulate."
-      C: "AI generation consumes specs directly, no reformulation needed now."
-      D: "Specs auto-reconcile against signal; AI flags gaps automatically."
-      E: "AI keeps specs self-maintaining; PM reviews surfaced conflicts only."
+      C: "AI consumes specs directly; builder's decisions are stated."
+      D: "Traceability automatic both ways; signal changes flag affected specs."
+      E: "AI keeps specs self-maintaining; PM reviews conflicts, ratifies resolutions."
 
   D5:
     title: "Prioritization & tradeoffs"
     levels:
-      A: "Backlog order argued case-by-case; AI drafts private business cases."
-      B: "Consistent framework exists; AI summarizes, financial expedience still decides."
-      C: "Cadence tied to budget; AI applies current intelligence directly."
-      D: "AI surfaces recommendations; PM ratifies or overrides with reasoning."
-      E: "AI-surfaced tradeoffs continuously maintained; PM audits for drift."
+      A: "Backlog order argued case-by-case; no framework or recorded rationale."
+      B: "Recurring and tied to strategy; financial expedience still decides."
+      C: "Cadenced framework weighs commitments, debt, goals; authority not budget-linked."
+      D: "Continuous, ratified framework uses current intelligence; authority budget-linked."
+      E: "AI surfaces recommendations; PM ratifies and decides novel tradeoffs."
 
   D6:
     title: "Executive engagement & authority"
     levels:
       A: "Authority diffuse, whoever has leverage; PM only coordinates."
       B: "PM guides authority; senior leadership still ratifies every decision."
-      C: "PM authority documented and narrow; leadership approves, not initiates."
-      D: "AI keeps decision basis visible; PM authority now self-sustaining."
-      E: "AI-assisted transparency real-time; engagement means surfacing conflicts only."
+      C: "PM and agent authority documented; leadership approves, not initiates."
+      D: "PM holds authority outright; executives hear conflicts and exceptions."
+      E: "AI-assisted transparency real-time; engagement surfaces conflicts, ensures fiduciary alignment."
 
   D7:
     title: "Organizational evangelism & alignment"
@@ -76,16 +76,16 @@ dimensions:
     title: "GTM cadence & market activation"
     levels:
       A: "GTM episodic, launch-driven; functions render positioning independently."
-      B: "AI drives cadenced GTM artifacts; functions still render independently."
-      C: "Shared AI model drives GTM; updates remain milestone-triggered only."
-      D: "AI updates pricing near-continuously; a defined cadence still remains."
+      B: "GTM on release cadence, AI-assisted; functions still render independently."
+      C: "Shared PM-owned model drives GTM; updates remain milestone-triggered."
+      D: "Pricing follows signals on cadence; functions pull current positioning."
       E: "AI maintains GTM continuously; pricing responds near-real-time."
 
   D10:
     title: "Experimentation & validation"
     levels:
       A: "Prototyping ad hoc; findings rarely feed back systematically."
-      B: "AI synthesizes validation findings; manual reformulation required for engineering."
+      B: "Experiments costed; AI synthesizes findings; reformulation still manual."
       C: "AI accelerates prototypes; parallel track's latency now shrinking."
       D: "Prototype velocity matches delivery; promote-or-discard is a product decision."
       E: "Prototype track subsumed; hypotheses flow straight through delivery."
@@ -97,13 +97,13 @@ dimensions:
       B: "AI assembles scheduled reviews; initiative-scoped, no portfolio visibility yet."
       C: "AI assembles evidence packages at review; feedback still manual."
       D: "AI surfaces anomalies continuously; only two failure classes distinguished."
-      E: "AI distinguishes all four failure classes; PM interprets responses."
+      E: "Four failure classes distinguished and routed; PM interprets anomalies."
 
   D12:
     title: "Feedback loop velocity"
     levels:
       A: "Cycle time unmeasured; handoffs dominate, response speed unknown."
       B: "Cycle time measured retrospectively; bottleneck handoff not yet identified."
-      C: "Cycle time tracked continuously; bottleneck resolution still separately planned."
+      C: "Cycle tracked continuously, waiting separated; bottleneck fixes separately planned."
       D: "Bottleneck closure now routine priority input, same as features."
       E: "Days-not-months cycle time; a genuine competitive differentiator now."
